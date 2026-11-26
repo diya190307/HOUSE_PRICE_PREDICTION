@@ -1,0 +1,13 @@
+# 1. read data
+
+# 2. observe which coloums to add to remove
+//remove country coloums and remove times from date colums 
+
+# 3. find duplicates & missing values and remove them
+
+# 4. find outliers
+
+# 5. observe noise in data
+
+# 6. give it to model for processing
+
